@@ -1,0 +1,5 @@
+{
+  "questions": [],
+  "skillMapping": {},
+  "_note": "题库占位文件。格式说明：questions[] 放真题/模拟题，skillMapping{} 映射题目到对应公式方法。由用户提供数据填充。"
+}

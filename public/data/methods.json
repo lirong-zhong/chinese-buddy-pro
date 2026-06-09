@@ -1,0 +1,58 @@
+{
+  "methods": [
+    {
+      "id": "bo_zhe",
+      "name": "波折构思法",
+      "category": "writing",
+      "summary": "让故事一波三折的结构公式",
+      "steps": ["故事背景", "出现困境", "解决困境", "故事结局"],
+      "scoring": {
+        "3": "有背景+困境+解决+结局",
+        "4": "有2次以上起伏",
+        "5": "情节意想不到，有真实细节，情感真挚"
+      }
+    },
+    {
+      "id": "chu_wu",
+      "name": "触物思人法",
+      "category": "writing",
+      "summary": "写出深情优美的开头",
+      "steps": ["看到物", "物和我", "想起谁"]
+    },
+    {
+      "id": "san_lian",
+      "name": "三连描写法",
+      "category": "writing",
+      "summary": "人物描写三连击",
+      "steps": ["连招(连续动作)", "花招(修辞修饰)", "叨狠话(语言描写)"]
+    },
+    {
+      "id": "bao_xiang",
+      "name": "诗词百宝箱",
+      "category": "writing",
+      "summary": "考场作文信手拈来引用古诗词",
+      "steps": ["选择情感主题", "浏览对应诗句", "练习自然引用"]
+    },
+    {
+      "id": "si_bu",
+      "name": "四步概括法",
+      "category": "reading",
+      "summary": "快速准确概括文章主旨",
+      "steps": ["找主角", "找行为", "找结果", "一句话概括"]
+    },
+    {
+      "id": "jie_jing",
+      "name": "借景析情",
+      "category": "reading",
+      "summary": "精准分析环境描写的作用",
+      "steps": ["环境特点", "人物情感", "情节发展"]
+    },
+    {
+      "id": "san_bu_yi",
+      "name": "三步译文法",
+      "category": "classical",
+      "summary": "攻克文言文翻译三大难点",
+      "steps": ["识别疑问句", "识别反问句", "识别倒装句", "翻译整句"]
+    }
+  ]
+}
